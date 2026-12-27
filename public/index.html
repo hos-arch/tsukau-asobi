@@ -448,17 +448,17 @@ const port = () => V.w < 700;
 
 // ---- 人：斜め向きの上半身。中の座標は、机の奥のふちが y=0、顔の中心が x=0。大人は左右を反対にして同じ形で描く ----
 const HEAD = { x: 0, y: -262, r: 98 }, MOUTH = { x: 46, y: -214 };
-const BOWL = { x: 152, y: 52, rx: 80, ry: 21 };                     // 茶わんのふち
-const REST = { x: -34, y: 142 }, GRIP = 118;                        // 机の上のスプーンの先／先から持つ所まで
-const SHO = { x: -58, y: -118 }, SEG = 162;                         // 手前の肩／腕の長さ（上・下 それぞれ）
-const HREST = { x: -84, y: 74 }, WAIT = { x: 152, y: -34 };         // 手を休める所／すくったまま待つ所
+const BOWL = { x: 56, y: 52, rx: 80, ry: 21 };                     // 茶わんのふち
+const REST = { x: 168, y: 112 }, GRIP = 118;                        // 机の上のスプーンの先／先から持つ所まで
+const SHO = { x: 68, y: -118 }, SEG = 170;                         // 手前の肩／腕の長さ（上・下 それぞれ）
+const HREST = { x: 172, y: 56 }, WAIT = { x: 62, y: -22 };         // 手を休める所／すくったまま待つ所
 const person = adult => ({ adult, f: adult ? -1 : 1, x: 0, y: 0, k: 1, a: 1, tid: 0, grabbing: 0, tip: { ...REST }, ang: 0, hold: 0, put: 0, hand: { ...HREST }, load: 0, open: 0, chew: 0, happy: 0, sp: 1, look: null });
 const kid = person(false), big = person(true);
 const toP = (m, q) => ({ x: (q.x - m.x) / (m.k * m.f), y: (q.y - m.y) / m.k });      // 場面 → 人の中
 const ofP = (m, q) => ({ x: m.x + q.x * m.k * m.f, y: m.y + q.y * m.k });
-const place = () => port() ? { x: 232, y: 520, k: 1.12 } : { x: 420, y: 420, k: 1.04 };
-const placeK = () => port() ? { x: 128, y: 520, k: 0.72 } : { x: 248, y: 420, k: 1 };  // 見本の間の、子どもの場所
-const placeA = () => port() ? { x: 512, y: 520, k: 0.8 } : { x: 800, y: 420, k: 1.08 };
+const place = () => port() ? { x: 244, y: 520, k: 1.12 } : { x: 404, y: 420, k: 1.04 };
+const placeK = () => port() ? { x: 130, y: 520, k: 0.72 } : { x: 176, y: 420, k: 1 };  // 見本の間の、子どもの場所
+const placeA = () => port() ? { x: 510, y: 520, k: 0.8 } : { x: 852, y: 420, k: 1.08 };
 
 // ph: show（スプーンが出る）／play（子どもの番）／demo（見本）／found・done（できた）／end
 const G = { ph: 'idle', busy: false, demo: false, found: 0, scoop: 0 };
@@ -486,7 +486,7 @@ const clone = p => ({ x: p.x, y: p.y });
 const gripOf = m => ({ x: m.tip.x + Math.cos(m.ang) * GRIP, y: m.tip.y + Math.sin(m.ang) * GRIP });
 const handOf = m => m.hold ? gripOf(m) : m.hand;
 const angAt = y => lerp(-0.98, 0.42, clamp((30 - y) / (30 - MOUTH.y), 0, 1));        // 茶わんでは先が下、口では横
-const inBowl = p => Math.abs(p.x - BOWL.x) < 82 && p.y > 0 && p.y < 110;
+const inBowl = p => Math.abs(p.x - BOWL.x) < 90 && p.y > 0 && p.y < 110;
 function tipTo(m, p, sec, done){ const a = clone(m.tip), id = ++m.tid; tween(sec, e => { if (m.tid !== id) return; m.tip.x = lerp(a.x, p.x, e); m.tip.y = lerp(a.y, p.y, e); }, done); }   // 新しい動きがはじまったら、前の動きはやめる
 function handTo(m, p, sec, done){ const a = clone(m.hand); tween(sec, e => { m.hand.x = lerp(a.x, p.x, e); m.hand.y = lerp(a.y, p.y, e); }, done); }
 function grab(m, sec, done){ m.grabbing = 1; handTo(m, gripOf(m), sec, () => { m.grabbing = 0; m.hold = 1; m.put = 0; softTap(); if (done) done(); }); }
@@ -504,30 +504,36 @@ function eat(m, done){
     m.load = 0; tween(0.25, e => { m.open = 1 - e; });
     later(0.25, () => {
       tween(2, e => { m.chew = Math.sin(e * PI * 3) ** 2; }, () => { m.chew = 0; });
-      tipTo(m, { x: 150, y: -130 }, 0.5, () => putBack(m, 0.9));
+      tipTo(m, { x: 120, y: -110 }, 0.5, () => putBack(m, 0.9));
       done();
     });
   }));
 }
+// 指で動かすときの向き（持つ所の高さで決める。机の上では平ら → 茶わんでは先が下 → 口では横）
+const angG = y => y > 0 ? lerp(0, -0.98, clamp((70 - y) / 70, 0, 1)) : lerp(-0.98, 0.42, clamp(-y / 160, 0, 1));
+const tipOf = (g, a) => ({ x: g.x - Math.cos(a) * GRIP, y: g.y - Math.sin(a) * GRIP });
 // 手の動き（毎こま）
 function upd(dt){
-  [kid, big].forEach(m => { if (m.hold && !m.put) m.ang += (angAt(m.tip.y) - m.ang) * (1 - Math.exp(-dt * 9)); });
-  if (!play() || !drag || !kid.hold) return;
-  const d = drag, u = Math.exp(-dt * 7); d.ox *= u; d.oy = -38 + (d.oy + 38) * u;            // 持つと、先が指の少し上に来る（指でかくれないように）
-  const t = kid.tip, near = clamp((-20 - t.y) / 80, 0, 1), over = Math.abs(d.p.x + d.ox - BOWL.x) < 104;
-  let x = clamp(d.p.x + d.ox, lerp(-150, MOUTH.x - 22, near), 258), y = clamp(d.p.y + d.oy, -400, over ? 84 : 165);
-  const g = { x: x + Math.cos(kid.ang) * GRIP - SHO.x, y: y + Math.sin(kid.ang) * GRIP - SHO.y }, L = Math.hypot(g.x, g.y), M = SEG * 2 - 4;
-  if (L > M){ x -= g.x * (1 - M / L); y -= g.y * (1 - M / L); }                              // 手の届く所まで
-  const q = 1 - Math.exp(-dt * 13); t.x += (x - t.x) * q; t.y += (y - t.y) * q;
-  if (!kid.load && inBowl(t) && t.y > 34){ kid.load = 1; G.scoop++; softTap(); }             // 茶わんに入れた → すくえる
-  else if (kid.load && dist(t, MOUTH) < 68){ drag = null; G.busy = true; eat(kid, got); }     // すくって、口へ → 食べる
+  const held = play() && drag && kid.hold;
+  [kid, big].forEach(m => { if (m.hold && !m.put && !(held && m === kid)) m.ang += (angAt(m.tip.y) - m.ang) * (1 - Math.exp(-dt * 9)); });
+  if (!held) return;
+  // 持つ所（画面の子の手）は、指との位置を変えずに、そのまま付いてくる
+  let x = clamp(drag.p.x + drag.ox, -60, 330), y = clamp(drag.p.y + drag.oy, -300, 140);
+  const dx = x - SHO.x, dy = y - SHO.y, L = Math.hypot(dx, dy), M = SEG * 2 - 4;
+  if (L > M){ x = SHO.x + dx * M / L; y = SHO.y + dy * M / L; }                              // 手の届く所まで
+  kid.ang += (angG(y) - kid.ang) * (1 - Math.exp(-dt * 14));
+  const t = tipOf({ x, y }, kid.ang);
+  kid.tip.x = t.x; kid.tip.y = t.y;
+  if (!kid.load && inBowl(t) && t.y > 20){ kid.load = 1; G.scoop++; softTap(); }             // 茶わんに入れた → すくえる
+  else if (kid.load && dist(t, MOUTH) < 70){ drag = null; G.busy = true; eat(kid, got); }     // すくって、口へ → 食べる
 }
 // 触れたとき：スプーン（か、持っている手）の近くだけ
 function segD(p, a, b){ const vx = b.x - a.x, vy = b.y - a.y, u = clamp(((p.x - a.x) * vx + (p.y - a.y) * vy) / (vx * vx + vy * vy), 0, 1); return Math.hypot(p.x - a.x - vx * u, p.y - a.y - vy * u); }
 function down(q, id){
   const p = toP(kid, q), e = { x: kid.tip.x + Math.cos(kid.ang) * 160, y: kid.tip.y + Math.sin(kid.ang) * 160 };
   if (segD(p, kid.tip, e) > 74) return;
-  drag = { id, p, ox: kid.tip.x - p.x, oy: kid.tip.y - p.y };
+  const g = gripOf(kid);
+  drag = { id, p, ox: g.x - p.x, oy: g.y - p.y };
   kid.tid++;
   if (!kid.hold && !kid.grabbing) grab(kid, 0.22, () => { if (!drag) let_(); });
 }
@@ -562,14 +568,14 @@ function demo(){
   stopSpeech(); setup(); G.ph = 'demo'; G.demo = true; kid.sp = 1;
   const a = place(), b = placeK(), c = placeA(), out = V.right + 330;
   const slide = (p, q) => e => { kid.x = lerp(p.x, q.x, e); kid.k = lerp(p.k, q.k, e); };
-  tween(0.8, slide(a, b)); big.a = 1; big.x = out;
+  tween(0.8, slide(a, b)); if (port()) tween(0.5, e => { kid.sp = 1 - e; }); big.a = 1; big.x = out;
   tween(0.9, e => { big.x = lerp(out, c.x, e); }, () => {
     say(phrase());
-    later(0.7, () => grab(big, 0.5, () => tipTo(big, { x: 96, y: 0 }, 0.6, () => tipTo(big, { x: 152, y: 78 }, 0.6, () => {
+    later(0.7, () => grab(big, 0.5, () => tipTo(big, { x: 76, y: -10 }, 0.6, () => tipTo(big, { x: 56, y: 72 }, 0.6, () => {
       big.load = 1; softTap();
       later(0.2, () => tipTo(big, WAIT, 0.7, () => later(0.2, () => tipTo(big, { x: MOUTH.x + 60, y: MOUTH.y + 14 }, 1, () => eat(big, () => {
         tween(0.4, e => { big.happy = e; });
-        later(2.6, () => { tween(0.8, e => { big.x = lerp(c.x, out, e); }, () => { big.a = 0; }); later(0.2, () => tween(0.8, slide(b, a), () => { G.demo = false; G.ph = 'play'; G.busy = false; })); });
+        later(2.6, () => { tween(0.8, e => { big.x = lerp(c.x, out, e); }, () => { big.a = 0; }); later(0.2, () => tween(0.8, slide(b, a), () => { kid.sp = 1; G.demo = false; G.ph = 'play'; G.busy = false; })); });
       })))));
     }))));
   });
@@ -649,8 +655,10 @@ function drawSpoon(m){
   ctx.restore();
 }
 function drawArm(m, C, skin){
-  const h = handOf(m), s = SHO, dx = h.x - s.x, dy = h.y - s.y, L = Math.min(Math.hypot(dx, dy), SEG * 2), sg = Math.min(SEG, L * 0.56 + 8), b = Math.sqrt(Math.max(0, sg * sg - L * L / 4)) / (L || 1);   // 近いときは、ひじを張りすぎない
-  const e = { x: s.x + dx / 2 - dy * b, y: s.y + dy / 2 + dx * b };                          // ひじは下へ
+  const h = handOf(m), s = SHO, dx = h.x - s.x, dy = h.y - s.y, L = Math.min(Math.hypot(dx, dy), SEG * 2) || 1;
+  const sg = clamp(L * 0.56 + 8, 112, SEG), b = Math.sqrt(Math.max(0, sg * sg - L * L / 4)) / L;
+  const c = [1, -1].map(d => ({ x: s.x + dx / 2 - dy * b * d, y: s.y + dy / 2 + dx * b * d }));
+  const e = c[0].x * 0.6 + c[0].y > c[1].x * 0.6 + c[1].y ? c[0] : c[1];                      // ひじは、体の外がわ・下へ
   limb([s, e, h], 34, skin); limb([s, { x: lerp(s.x, e.x, 0.72), y: lerp(s.y, e.y, 0.72) }], 50, C.shirt);
 }
 function drawFist(m, skin){
@@ -663,12 +671,12 @@ function drawFist(m, skin){
 }
 // 机の手前がわ：茶わん・スプーン・腕
 function drawFront(m, C, skin){
-  const w = { x: BOWL.x + BOWL.rx - 2, y: BOWL.y + 26 };
-  limb([{ x: 84, y: -112 }, { x: 170, y: -34 }, { x: w.x + 6, y: w.y - 6 }], 32, skin); limb([{ x: 84, y: -112 }, { x: 146, y: -56 }], 46, C.shirt);
-  bowlBack(); const dip = m.hold && !m.put && Math.abs(m.tip.x - BOWL.x) < 84 && m.tip.y > BOWL.y - 28;
+  const w = { x: BOWL.x - BOWL.rx + 2, y: BOWL.y + 26 };
+  limb([{ x: -76, y: -112 }, { x: -112, y: -8 }, { x: w.x - 6, y: w.y - 4 }], 32, skin); limb([{ x: -76, y: -112 }, { x: -101, y: -40 }], 46, C.shirt);
+  bowlBack(); const dip = m.hold && !m.put && Math.abs(m.tip.x - BOWL.x) < 84 && m.tip.y > BOWL.y - 28 && m.tip.y < BOWL.y + 44;
   if (dip) drawSpoon(m);
   bowlFront();
-  ctx.beginPath(); ctx.ellipse(w.x, w.y, 17, 21, 0.3, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge();   // 茶わんをささえる手
+  ctx.beginPath(); ctx.ellipse(w.x, w.y, 17, 21, -0.3, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge();   // 茶わんをささえる手
   if (!m.hold) drawSpoon(m);
   drawArm(m, C, skin);
   if (m.hold && !dip) drawSpoon(m);                  // 運ぶ間、スプーンが腕でかくれないように
@@ -831,9 +839,10 @@ let rzT = null;
 window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { resize(); if (started) newRound(); }, 200); });
 
 // 自動確認用（画面には出ない）
+const aim = t => { let g = { x: t.x + GRIP, y: t.y }; for (let i = 0; i < 60; i++){ const a = angG(g.y), n = { x: t.x + Math.cos(a) * GRIP, y: t.y + Math.sin(a) * GRIP }; g = { x: (g.x + n.x) / 2, y: (g.y + n.y) / 2 }; } return g; };   // 先を t に置くための、持つ所
 window.__ta = {
   st: () => ({ ph: G.ph, busy: G.busy, demo: G.demo, found: G.found, scoop: G.scoop, frozen, drag: !!drag, hold: kid.hold, load: kid.load, sp: kid.sp, big: big.a,
-               tip: toS(ofP(kid, kid.tip)), handle: toS(ofP(kid, gripOf(kid))), bowl: toS(ofP(kid, BOWL)), mouth: toS(ofP(kid, MOUTH)), head: toS(ofP(kid, HEAD)), next: $('nextBtn').classList.contains('show') }),
+               tip: toS(ofP(kid, kid.tip)), handle: toS(ofP(kid, gripOf(kid))), bowl: toS(ofP(kid, BOWL)), aimBowl: toS(ofP(kid, aim({ x: BOWL.x, y: 62 }))), aimMouth: toS(ofP(kid, aim({ x: MOUTH.x + 8, y: MOUTH.y + 6 }))), aimEmpty: toS(ofP(kid, aim({ x: MOUTH.x + 8, y: MOUTH.y + 6 }))), mouth: toS(ofP(kid, MOUTH)), head: toS(ofP(kid, HEAD)), next: $('nextBtn').classList.contains('show') }),
   set: (k, v) => { applySet(k, v); markOpts(); }, round: () => newRound(), demo: () => demo(), phrase: () => phrase(), speed: k => { timeScale = k; }
 };
 
