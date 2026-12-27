@@ -1,7 +1,7 @@
 {
   "id": "tsukau-asobi",
   "title": "つかう あそび",
-  "desc": "スプーンですくって、口へ運ぶ。",
+  "desc": "スプーンやコップを、使ってみる。",
   "url": "https://tsukau-asobi.vbw.workers.dev/",
   "order": [14],
   "icon": "tsukau",

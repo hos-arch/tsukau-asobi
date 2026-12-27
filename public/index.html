@@ -87,36 +87,44 @@ button:focus-visible{outline:3px solid #e0b24a;outline-offset:2px}
 </head>
 <body>
 
-<canvas id="stage" aria-label="画面の子の手を動かして、スプーンを使う遊び"></canvas>
+<canvas id="stage" aria-label="画面の子の手を動かして、身のまわりの物を使う遊び"></canvas>
 
 <div id="intro" role="dialog" aria-labelledby="introTitle">
   <div class="card">
     <h1 id="introTitle">つかう あそび（支援者用の説明）</h1>
-    <p>身のまわりの物を、その物の使い道に合わせて使う遊びです。いまは<b>スプーン</b>で遊べます。</p>
-    <p><b>本物のスプーンを、画面のそばに置いてください。</b>「画面の子が食べたら、次は本物のスプーンで」と、交代で遊ぶのがおすすめです。</p>
+    <p>身のまわりの物を、その物の使い道に合わせて使う遊びです。<b>スプーン・コップ・くし・ぼうし・めがね</b>から、1つ選んで遊びます。</p>
+    <p><b>同じ種類の本物を、画面のそばに置いてください。</b>「画面の子が食べたら、次は本物のスプーンで」のように、交代で遊ぶのがおすすめです。</p>
     <h2>すすめ方</h2>
     <ol>
-      <li>スプーンが出たら、<b>「スプーンだよ」と名前を言ってください</b>。はじめは、機械の声は出ません。</li>
-      <li>子どもがスプーンに触れると、画面の子がスプーンを持ちます。指を動かすと、手がついてきます。</li>
-      <li>茶わんの中に入れると、中身がすくえます。そのまま口へ運ぶと、画面の子が食べます。</li>
-      <li>食べたら、もう一度「スプーンだよ」と言ってください。小さなお祝いのあと、次の回がはじまります。</li>
-      <li>すくう前に口へ運んだり、空中で振ったりしたときは、何も起きません。×や失敗の音は出しません。指をはなすと、スプーンは机に戻ります。すくったあとなら、持ったまま待っています。</li>
-      <li>むずかしいときは、画面のはしの手のしるしを少し長押しすると、見本を1回見せます。大人が、別のスプーンで食べて見せます。</li>
+      <li>はじめはスプーンです。ほかの物は、右上の点を1秒ほど長押しして「使うもの」で選びます。</li>
+      <li>物が出たら、<b>「スプーンだよ」のように名前を言ってください</b>。はじめは、機械の声は出ません。</li>
+      <li>子どもが物に触れると、画面の子がその物を持ちます。指を動かすと、手がついてきます。</li>
+      <li>使う場所まで運ぶと、画面の子がその物を使います。
+        <ul>
+          <li><b>スプーン</b>：茶わんに入れてすくい、口へ運ぶ。</li>
+          <li><b>コップ</b>：口へ運ぶ。</li>
+          <li><b>くし</b>：頭の上の髪に当てて、下へ動かす。</li>
+          <li><b>ぼうし</b>：頭の上へ運ぶ。</li>
+          <li><b>めがね</b>：目のところへ運ぶ。</li>
+        </ul></li>
+      <li>使えたら、もう一度名前を言ってください。小さなお祝いのあと、同じ物で次の回がはじまります。</li>
+      <li>空中で振るだけのときや、スプーンですくう前に口へ運んだときは、何も起きません。×や失敗の音は出しません。指をはなすと、物は机に戻ります。スプーンは、すくったあとなら持ったまま待っています。</li>
+      <li>むずかしいときは、画面のはしの手のしるしを少し長押しすると、見本を1回見せます。大人が、別の同じ物を使って見せます。</li>
       <li>見本だけでむずかしいときは、子どもの手にあなたの手をそえて、一緒に動かしてください。設定の「触れ方」が「最初の指だけ」のときは、子どもの指が先に触れるようにします。</li>
     </ol>
     <h2>見るところ</h2>
     <ul>
-      <li><b>持てたか</b>：スプーンに気づいて、自分から触れたか。</li>
-      <li><b>使う場所へ向かったか</b>：茶わんや口の方へ、自分から動かしたか。</li>
-      <li><b>使い道に合った動きをしたか</b>：すくってから、口へ運んだか。</li>
+      <li><b>持てたか</b>：物に気づいて、自分から触れたか。</li>
+      <li><b>使う場所へ向かったか</b>：茶わん、口、髪、頭、目の方へ、自分から動かしたか。</li>
+      <li><b>使い道に合った動きをしたか</b>：すくってから口へ運ぶ、髪に当ててとかす、など。</li>
       <li><b>振るだけ・回すだけで終わっていないか</b>：見本を見たあとで、動きが変わるか。</li>
       <li><b>本物でもできるか</b>：画面でできたことと、本物でできることは、分けて見てください。</li>
     </ul>
     <h2>本物で遊ぶとき</h2>
     <ul>
-      <li>子どもがよく知っている物を1つ選んで、手に持たせます。「スプーンだよ」と、<b>必ず名前を言いながら</b>教えます。</li>
+      <li>子どもがよく知っている物を1つ選んで、手に持たせます。「スプーンだよ」のように、<b>必ず名前を言いながら</b>教えます。</li>
       <li>スプーンで、茶わんの中の物をすくいます。できないときは、大人が<b>別のスプーン</b>で、すくって食べるまねをして見せます。手をそえて教えてもかまいません。</li>
-      <li>コップ、くし、帽子、めがね、鏡、おもちゃの電話なども、同じように1つずつ行います。</li>
+      <li>コップ、くし、帽子、めがねも、同じように1つずつ行います。画面にない鏡やおもちゃの電話も、本物で行えます。</li>
       <li>遊びの時間だけでなく、食事、身じたく、外出の前など、<b>毎日の生活の中で</b>教えていきます。</li>
       <li>続ける回数は決まっていません。子どもの様子を見て決めてください。</li>
     </ul>
@@ -162,6 +170,20 @@ button:focus-visible{outline:3px solid #e0b24a;outline-offset:2px}
     <h1 id="ptitle">支援者メニュー</h1>
     <p class="note">押すとすぐに変わります。カメラもマイクも使いません。名前や記録は保存しません。</p>
 
+    <section class="group" aria-labelledby="gItem">
+      <h2 id="gItem">使うもの</h2>
+      <div class="row">
+        <div class="opts">
+          <button class="opt" data-set="item" data-v="spoon">スプーン</button>
+          <button class="opt" data-set="item" data-v="cup">コップ</button>
+          <button class="opt" data-set="item" data-v="comb">くし</button>
+          <button class="opt" data-set="item" data-v="hat">ぼうし</button>
+          <button class="opt" data-set="item" data-v="glasses">めがね</button>
+        </div>
+        <p class="note">子どもがよく知っている物を1つ選びます。自動では変わりません。同じ物を続けて、子どもの様子を見て、次の物を選んでください。変えると、とじたときに新しい回からはじめます。</p>
+      </div>
+    </section>
+
     <section class="group" aria-labelledby="gPlay">
       <h2 id="gPlay">すすめかた</h2>
       <div class="row" id="voiceRow">
@@ -170,7 +192,7 @@ button:focus-visible{outline:3px solid #e0b24a;outline-offset:2px}
           <button class="opt" data-set="voice" data-v="off">なし</button>
           <button class="opt" data-set="voice" data-v="name">あり</button>
         </div>
-        <p class="note">なし：大人の声で「スプーンだよ」と言います（おすすめ）。あり：スプーンが出たときと、使えたときに、端末の声が「スプーンだよ」と言います。</p>
+        <p class="note">なし：大人の声で「スプーンだよ」のように言います（おすすめ）。あり：物が出たときと、使えたときに、端末の声が名前を言います。</p>
         <button id="voiceTestBtn" class="opt wide" type="button">声をためす</button>
         <p id="voiceMsg" class="note" role="status"></p>
       </div>
@@ -188,7 +210,7 @@ button:focus-visible{outline:3px solid #e0b24a;outline-offset:2px}
           <button class="opt" data-set="next" data-v="auto">じどう</button>
           <button class="opt" data-set="next" data-v="adult">おとなが おす</button>
         </div>
-        <p class="note">じどう：できて少ししたら、次の回へ。おとなが おす：そのまま待ちます。本物のスプーンと交代で遊ぶときに便利です。画面のはしの「&gt;&gt;」を少し長押しして次へ。</p>
+        <p class="note">じどう：できて少ししたら、次の回へ。おとなが おす：そのまま待ちます。本物と交代で遊ぶときに便利です。画面のはしの「&gt;&gt;」を少し長押しして次へ。</p>
       </div>
       <button id="againBtn" class="opt wide" type="button">新しい回を、はじめから</button>
     </section>
@@ -265,7 +287,7 @@ const mid = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
 const TAU = Math.PI * 2, PI = Math.PI;
 
 // ---- 設定（保存しない）----
-const S = { voice: 'off', mspd: 'slow', next: 'auto', touch: 'first', look: 'mid', cel: 'soft', vol: 30, sound: true, skin: 'a' };
+const S = { item: 'spoon', voice: 'off', mspd: 'slow', next: 'auto', touch: 'first', look: 'mid', cel: 'soft', vol: 30, sound: true, skin: 'a' };
 const SKIN = { a: '#f1cfae', b: '#d9a77c', c: '#9c6b4a' };
 const LOOK = { soft: { edge: 0.14, lw: 1 }, mid: { edge: 0.26, lw: 1.5 }, strong: { edge: 0.5, lw: 2.6 } };
 const SLEEVE = '#d9c39a';                 // 大人の服（サーキット あそびの大人と同じ色）
@@ -445,35 +467,70 @@ const toV = p => ({ x: (p.x - V.ox) / V.s, y: (p.y - V.oy) / V.s });
 const toS = p => ({ x: p.x * V.s + V.ox, y: p.y * V.s + V.oy });
 const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 const port = () => V.w < 700;
+const phone = () => Math.min(W, H) < 500;                            // iPhone では、人と物を大きく描く
 
 // ---- 人：斜め向きの上半身。中の座標は、机の奥のふちが y=0、顔の中心が x=0。大人は左右を反対にして同じ形で描く ----
 const HEAD = { x: 0, y: -262, r: 98 }, MOUTH = { x: 46, y: -214 };
-const BOWL = { x: 56, y: 52, rx: 80, ry: 21 };                     // 茶わんのふち
-const REST = { x: 168, y: 112 }, GRIP = 118;                        // 机の上のスプーンの先／先から持つ所まで
-const SHO = { x: 68, y: -118 }, SEG = 170;                         // 手前の肩／腕の長さ（上・下 それぞれ）
-const HREST = { x: 172, y: 56 }, WAIT = { x: 62, y: -22 };         // 手を休める所／すくったまま待つ所
-const person = adult => ({ adult, f: adult ? -1 : 1, x: 0, y: 0, k: 1, a: 1, tid: 0, grabbing: 0, tip: { ...REST }, ang: 0, hold: 0, put: 0, hand: { ...HREST }, load: 0, open: 0, chew: 0, happy: 0, sp: 1, look: null });
+const BOWL = { x: 110, y: 52, rx: 80, ry: 21 };                     // 茶わんのふち
+const SHO = { x: 74, y: -112 };
+// ---- 姿勢：手（h）・スプーンの向き（a）・ひじ（e）・顔の寄せ方（hd：横・下・かたむき）を、場面ごとに決めておく ----
+// 0 持つ／1 茶わんの上／2 入れる／3 手前へかき寄せる／4 持ち上げる／5 口へ／6 口（顔が寄ってむかえる）
+const rot = (v, a) => ({ x: v[0] * Math.cos(a) - v[1] * Math.sin(a), y: v[0] * Math.sin(a) + v[1] * Math.cos(a) });
+const keys = (grip, list) => list.map(([x, y, a, ex, ey, hd]) => { const g = rot(grip, a); return { h: { x: x + g.x, y: y + g.y }, a, e: { x: ex, y: ey }, hd }; });
+// name：名前／rest：机の上の位置と向き／grip：物の中心から、持つ所まで／key：姿勢／end：使う場所に着く番号／use：使う場所／hit：触れる所（物の中の線と太さ）
+const ITEM = {
+  spoon: { name: 'スプーン', rest: [210, 106, -0.7], grip: [100, 0], hit: [0, 0, 150, 0, 74], key: keys([100, 0], [
+    [210, 106, -0.7, 204, -50, [2, 6, 0.03]], [160, 24, -0.8, 198, -84, [4, 10, 0.06]], [146, 74, -1.05, 182, -86, [6, 16, 0.09]], [72, 73, -0.85, 172, -78, [6, 17, 0.09]],
+    [90, -4, -0.4, 190, -98, [7, 14, 0.07]], [98, -106, -0.34, 206, -66, [9, 15, 0.07]], [66, -186, -0.28, 206, -74, [10, 20, 0.08]] ]) },
+  // 0 持つ／1・2 運ぶ／3 口に着く／4 かたむけて飲む
+  cup: { name: 'コップ', rest: [116, 74, 0], grip: [58, 0], hit: [-20, 0, 50, 0, 80], end: 3, use: [46, -214, 34], key: keys([58, 0], [
+    [116, 74, 0, 192, -34, [2, 6, 0.03]], [134, -30, 0, 206, -66, [3, 8, 0.04]], [130, -120, -0.05, 216, -84, [5, 11, 0.05]], [108, -166, -0.28, 214, -92, [8, 14, 0.06]], [104, -214, -0.92, 218, -150, [2, 4, -0.07]] ]) },
+  // 0 持つ／1・2 運ぶ／3 髪に当てる／4・5 上から下へ、とかす
+  comb: { name: 'くし', rest: [192, 112, -0.55], grip: [82, 0], hit: [-30, 0, 110, 0, 74], end: 3, use: [66, -330, 44], key: keys([82, 0], [
+    [192, 112, -0.55, 204, -34, [2, 6, 0.03]], [190, 0, -0.2, 214, -50, [1, 3, 0.02]], [196, -196, 0.15, 232, -112, [0, 2, 0]], [74, -334, 0.38, 228, -212, [0, 4, 0.03]], [112, -262, 0.8, 222, -138, [0, 4, 0.02]], [122, -190, 1.05, 214, -84, [0, 3, 0]] ]) },
+  // 0 持つ／1〜3 運ぶ／4 頭にのせる
+  hat: { name: 'ぼうし', rest: [164, 130, 0], grip: [110, -2], hit: [-60, -20, 100, -10, 84], end: 4, use: [4, -350, 60], key: keys([110, -2], [
+    [164, 130, 0, 212, -16, [3, 8, 0.04]], [176, -20, -0.1, 226, -50, [2, 4, 0.02]], [168, -200, -0.2, 236, -126, [0, 0, 0]], [84, -358, -0.18, 236, -214, [0, 0, 0]], [4, -320, 0, 216, -216, [0, 0, 0]] ]) },
+  // 0 持つ／1〜3 運ぶ／4 目にかける
+  glasses: { name: 'めがね', rest: [132, 92, 0], grip: [74, 4], hit: [-70, 0, 70, 0, 74], end: 4, use: [38, -262, 44], key: keys([74, 4], [
+    [132, 92, 0, 198, -26, [2, 6, 0.03]], [156, -30, -0.1, 214, -62, [2, 4, 0.02]], [146, -150, -0.06, 226, -112, [0, 2, 0]], [96, -236, 0, 224, -168, [0, 0, 0]], [38, -264, 0, 218, -178, [0, 0, 0]] ]) }
+};
+let I = ITEM.spoon;                                                  // いま使っている物
+const spoon = () => I === ITEM.spoon;
+const restPos = () => ({ tip: { x: I.rest[0], y: I.rest[1] }, ang: I.rest[2] });
+const FREE = { h: { x: 236, y: 24 }, a: 0.5, e: { x: 194, y: -58 }, hd: [0, 0, 0] };
+const mix = (A, B, u) => ({ h: { x: lerp(A.h.x, B.h.x, u), y: lerp(A.h.y, B.h.y, u) }, a: lerp(A.a, B.a, u), e: { x: lerp(A.e.x, B.e.x, u), y: lerp(A.e.y, B.e.y, u) }, hd: A.hd.map((v, i) => lerp(v, B.hd[i], u)) });
+// 決めた姿勢の間を、なめらかにつなぐ
+function poseAt(u){
+  const n = I.key.length - 1; u = clamp(u, 0, n); const i = Math.min(n - 1, Math.floor(u)), t = u - i, K = j => I.key[clamp(j, 0, n)];
+  const c = f => { const a = f(K(i - 1)), b = f(K(i)), d = f(K(i + 1)), e = f(K(i + 2)); return 0.5 * (2 * b + (d - a) * t + (2 * a - 5 * b + 4 * d - e) * t * t + (3 * b - a - 3 * d + e) * t * t * t); };
+  return { h: { x: c(k => k.h.x), y: c(k => k.h.y) }, a: c(k => k.a), e: { x: c(k => k.e.x), y: c(k => k.e.y) }, hd: [0, 1, 2].map(n => c(k => k.hd[n])) };
+}
+const person = adult => ({ adult, f: adult ? -1 : 1, x: 0, y: 0, k: 1, a: 1, u: 0, P: FREE, so: { x: 0, y: 0 }, grabbing: 0, ...restPos(), hold: 0, load: 0, open: 0, chew: 0, happy: 0, sp: 1, worn: 0, full: 1, tidy: 0, look: null });
 const kid = person(false), big = person(true);
 const toP = (m, q) => ({ x: (q.x - m.x) / (m.k * m.f), y: (q.y - m.y) / m.k });      // 場面 → 人の中
 const ofP = (m, q) => ({ x: m.x + q.x * m.k * m.f, y: m.y + q.y * m.k });
-const place = () => port() ? { x: 244, y: 520, k: 1.12 } : { x: 404, y: 420, k: 1.04 };
-const placeK = () => port() ? { x: 130, y: 520, k: 0.72 } : { x: 176, y: 420, k: 1 };  // 見本の間の、子どもの場所
-const placeA = () => port() ? { x: 510, y: 520, k: 0.8 } : { x: 852, y: 420, k: 1.08 };
+// 人の場所と大きさ。y は机の奥のふち。ぼうしは頭の上に場所がいるので、少し下げる
+const hatty = () => I === ITEM.hat;
+const place = () => port() ? (phone() ? { x: 182, y: 570, k: 1.36 } : { x: 244, y: 520, k: 1.12 }) : phone() ? (hatty() ? { x: 380, y: 524, k: 1.06 } : { x: 370, y: 494, k: 1.24 }) : hatty() ? { x: 400, y: 474, k: 0.98 } : { x: 404, y: 420, k: 1.04 };
+// 見本の間：子どもは横へ寄る。iPhone のたて向きでは、子どもは画面の外へ出て、大人だけを大きく見せる
+const placeK = () => { const y = place().y; return port() ? (phone() ? { x: -480, y, k: 1.36 } : { x: 112, y, k: 0.68 }) : phone() ? { x: 150, y, k: hatty() ? 1 : 1.14 } : { x: 176, y, k: hatty() ? 0.94 : 1 }; };
+const placeA = () => { const y = place().y; return port() ? (phone() ? { x: 456, y, k: 1.28 } : { x: 524, y, k: 0.76 }) : phone() ? { x: 862, y, k: hatty() ? 1.04 : 1.18 } : { x: 852, y, k: hatty() ? 0.98 : 1.08 }; };
 
 // ph: show（スプーンが出る）／play（子どもの番）／demo（見本）／found・done（できた）／end
 const G = { ph: 'idle', busy: false, demo: false, found: 0, scoop: 0 };
 let drag = null, ready1 = 0;
 const play = () => G.ph === 'play' && !G.busy;
-const phrase = () => 'スプーンだよ';
+const phrase = () => ITEM[S.item].name + 'だよ';
 
 function clearScene(){
   tasks = []; tws = []; drag = null;
   Object.assign(G, { ph: 'show', busy: true, demo: false });
   $('nextBtn').classList.remove('show');
-  [kid, big].forEach(m => Object.assign(m, { tid: m.tid + 1, grabbing: 0, tip: { ...REST }, ang: 0, hold: 0, put: 0, hand: { ...HREST }, load: 0, open: 0, chew: 0, happy: 0, sp: 1 }));
+  [kid, big].forEach(m => Object.assign(m, { u: 0, P: FREE, so: { x: 0, y: 0 }, grabbing: 0, ...restPos(), hold: 0, load: 0, open: 0, chew: 0, happy: 0, sp: 1, worn: 0, full: 1, tidy: 0 }));
   Object.assign(kid, place(), { sp: 0 }); Object.assign(big, placeA(), { a: 0 });
 }
-function setup(){ clearScene(); layout(); Object.assign(kid, place()); Object.assign(big, placeA()); ready1 = 1; }
+function setup(){ I = ITEM[S.item]; clearScene(); layout(); Object.assign(kid, place()); Object.assign(big, placeA()); ready1 = 1; }
 function newRound(){ stopSpeech(); setup(); begin(); }
 // スプーンが出て、名前を言って、子どもの番へ
 function begin(){
@@ -482,67 +539,97 @@ function begin(){
 }
 
 // ---- スプーンの動き ----
-const clone = p => ({ x: p.x, y: p.y });
-const gripOf = m => ({ x: m.tip.x + Math.cos(m.ang) * GRIP, y: m.tip.y + Math.sin(m.ang) * GRIP });
-const handOf = m => m.hold ? gripOf(m) : m.hand;
-const angAt = y => lerp(-0.98, 0.42, clamp((30 - y) / (30 - MOUTH.y), 0, 1));        // 茶わんでは先が下、口では横
-const inBowl = p => Math.abs(p.x - BOWL.x) < 90 && p.y > 0 && p.y < 110;
-function tipTo(m, p, sec, done){ const a = clone(m.tip), id = ++m.tid; tween(sec, e => { if (m.tid !== id) return; m.tip.x = lerp(a.x, p.x, e); m.tip.y = lerp(a.y, p.y, e); }, done); }   // 新しい動きがはじまったら、前の動きはやめる
-function handTo(m, p, sec, done){ const a = clone(m.hand); tween(sec, e => { m.hand.x = lerp(a.x, p.x, e); m.hand.y = lerp(a.y, p.y, e); }, done); }
-function grab(m, sec, done){ m.grabbing = 1; handTo(m, gripOf(m), sec, () => { m.grabbing = 0; m.hold = 1; m.put = 0; softTap(); if (done) done(); }); }
-// 机へ静かに戻して、手をはなす
-function putBack(m, sec, done){
-  const a = clone(m.tip), a0 = m.ang; m.put = 1; m.tid++;
-  tween(sec, e => { m.tip.x = lerp(a.x, REST.x, e); m.tip.y = lerp(a.y, REST.y, e) - Math.sin(e * PI) * 14; m.ang = lerp(a0, 0, e); }, () => {
-    m.hand = gripOf(m); m.hold = 0; m.put = 0; handTo(m, HREST, 0.4, done);
-  });
+const gripOf = m => { const g = rot(I.grip, m.ang); return { x: m.tip.x + g.x, y: m.tip.y + g.y }; };
+const soft = (x, y, max) => { const l = Math.hypot(x, y) || 1, k = max * (1 - Math.exp(-l / max)) / l; return { x: x * k, y: y * k }; };
+function setP(m, P){
+  const o = m.so; m.P = { h: { x: P.h.x + o.x, y: P.h.y + o.y }, a: P.a, e: { x: P.e.x + o.x * 0.35, y: P.e.y + o.y * 0.35 }, hd: P.hd };
+  if (m.hold){ m.ang = P.a; const g = rot(I.grip, P.a); m.tip = { x: m.P.h.x - g.x, y: m.P.h.y - g.y }; }
 }
-// 食べる：口をあける → 入れる → とじて、もぐもぐ → スプーンを机へ
+function poseTo(m, B, sec, done){ const A = m.P; m.so = { x: 0, y: 0 }; tween(sec, e => setP(m, mix(A, B, e)), done); }
+function goU(m, u1, sec, done){ const u0 = m.u; tween(sec, e => { m.u = lerp(u0, u1, e); if (spoon() && m.u > 2) m.load = Math.max(m.load, clamp((m.u - 2.35) / 0.5, 0, 1)); mouthBy(m); combBy(m); setP(m, poseAt(m.u)); }, done); }
+const combBy = m => { if (I === ITEM.comb && m.u > 3) m.tidy = Math.max(m.tidy, clamp((m.u - 3) / 1.85, 0, 1)); };   // とかした分だけ、髪がととのう
+const mouthBy = m => { if (m.load) m.open = clamp((m.u - 4.7) / 0.8, 0, 1); };              // 近づくと、口をあけてむかえる
+function grab(m, sec, done){ m.grabbing = 1; poseTo(m, I.key[0], sec, () => { m.grabbing = 0; m.hold = 1; m.u = 0; softTap(); if (done) done(); }); }
+function putBack(m, sec, done){ m.u = 0; poseTo(m, I.key[0], sec, () => { m.hold = 0; Object.assign(m, restPos()); poseTo(m, FREE, 0.4, done); }); }
+// 食べる：口に入れる → とじて、もぐもぐ → スプーンを机へ
 function eat(m, done){
-  tween(0.3, e => { m.open = e; });
-  tipTo(m, { x: MOUTH.x + 6, y: MOUTH.y + 4 }, 0.45, () => later(0.15, () => {
+  m.so = { x: 0, y: 0 };
+  poseTo(m, I.key[6], 0.2, () => later(0.15, () => {
     m.load = 0; tween(0.25, e => { m.open = 1 - e; });
-    later(0.25, () => {
-      tween(2, e => { m.chew = Math.sin(e * PI * 3) ** 2; }, () => { m.chew = 0; });
-      tipTo(m, { x: 120, y: -110 }, 0.5, () => putBack(m, 0.9));
-      done();
-    });
+    later(0.35, () => { tween(2, e => { m.chew = Math.sin(e * PI * 3) ** 2; }, () => { m.chew = 0; }); poseTo(m, { ...I.key[4], hd: [0, 0, 0] }, 0.6, () => putBack(m, 0.7)); done(); });
   }));
 }
-// 指で動かすときの向き（持つ所の高さで決める。机の上では平ら → 茶わんでは先が下 → 口では横）
-const angG = y => y > 0 ? lerp(0, -0.98, clamp((70 - y) / 70, 0, 1)) : lerp(-0.98, 0.42, clamp(-y / 160, 0, 1));
-const tipOf = (g, a) => ({ x: g.x - Math.cos(a) * GRIP, y: g.y - Math.sin(a) * GRIP });
-// 手の動き（毎こま）
+// 飲む：かたむけて、ごくごく → もどして、机へ
+function drink(m, done){
+  m.so = { x: 0, y: 0 }; tween(0.2, e => { m.open = e * 0.35; });
+  poseTo(m, I.key[4], 0.6, () => {
+    tween(1.3, e => { m.full = 1 - e * 0.85; m.chew = Math.sin(e * PI * 3) ** 2; }, () => {
+      m.chew = 0; tween(0.2, e => { m.open = 0.35 * (1 - e); }); poseTo(m, { ...I.key[2], hd: [0, 0, 0] }, 0.6, () => putBack(m, 0.7)); done();
+    });
+  });
+}
+// とかし終わり：くしを机へ
+function combed(m, done){ m.tidy = 1; m.so = { x: 0, y: 0 }; later(0.15, () => { poseTo(m, { ...I.key[1], hd: [0, 0, 0] }, 0.7, () => putBack(m, 0.5)); done(); }); }
+// 身につける（ぼうし・めがね）：のせて、手をはなす
+function wear(m, done){ m.so = { x: 0, y: 0 }; poseTo(m, I.key[4], 0.25, () => { softTap(); m.hold = 0; m.worn = 1; const P = m.P; poseTo(m, mix(P, { ...FREE, e: { x: 226, y: -120 }, h: { x: 212, y: -170 } }, 1), 0.45, () => poseTo(m, FREE, 0.55)); done(); }); }
+const FIN = { spoon: eat, cup: drink, comb: combed, hat: wear, glasses: wear };
+const finish = (m, done) => FIN[S.item](m, done);
+// ---- 指 → 動き。茶わんに近づくと入れる（A）。入れたあとは、口に近づいた分だけ、かき寄せる → 持ち上げる → 口へ と進む（B）----
+const DIP = ITEM.spoon.key[2].h, LIP = ITEM.spoon.key[6].h;
+const PG = [[0, 2], [0.14, 3], [0.3, 4], [0.62, 5], [0.88, 6]];
+const uOf = g => { for (let i = 1; i < PG.length; i++) if (g < PG[i][0]) return lerp(PG[i - 1][1], PG[i][1], clamp((g - PG[i - 1][0]) / (PG[i][0] - PG[i - 1][0]), 0, 1)); return 6; };
+const gOf = u => { for (let i = 1; i < PG.length; i++) if (u <= PG[i][1]) return lerp(PG[i - 1][0], PG[i][0], u - PG[i - 1][1]); return 0.88; };
+const inBowl = p => Math.hypot((p.x - BOWL.x) / 96, (p.y - 44) / 66) < 1;
+const lipD = (f, p) => Math.min(dist(f, LIP), dist(p, MOUTH) * 1.0);
 function upd(dt){
-  const held = play() && drag && kid.hold;
-  [kid, big].forEach(m => { if (m.hold && !m.put && !(held && m === kid)) m.ang += (angAt(m.tip.y) - m.ang) * (1 - Math.exp(-dt * 9)); });
-  if (!held) return;
-  // 持つ所（画面の子の手）は、指との位置を変えずに、そのまま付いてくる
-  let x = clamp(drag.p.x + drag.ox, -60, 330), y = clamp(drag.p.y + drag.oy, -300, 140);
-  const dx = x - SHO.x, dy = y - SHO.y, L = Math.hypot(dx, dy), M = SEG * 2 - 4;
-  if (L > M){ x = SHO.x + dx * M / L; y = SHO.y + dy * M / L; }                              // 手の届く所まで
-  kid.ang += (angG(y) - kid.ang) * (1 - Math.exp(-dt * 14));
-  const t = tipOf({ x, y }, kid.ang);
-  kid.tip.x = t.x; kid.tip.y = t.y;
-  if (!kid.load && inBowl(t) && t.y > 20){ kid.load = 1; G.scoop++; softTap(); }             // 茶わんに入れた → すくえる
-  else if (kid.load && dist(t, MOUTH) < 70){ drag = null; G.busy = true; eat(kid, got); }     // すくって、口へ → 食べる
+  if (!(play() && drag && kid.hold)) return;
+  if (!spoon()) return updUse(dt);
+  const d = drag, p = d.p, f = { x: p.x + d.ox, y: p.y + d.oy }; let to, max;
+  if (!d.B){
+    const hit = inBowl(p) || (dist(f, DIP) < 40 && f.y > -36);
+    to = hit ? 2 : clamp(1.25 * (1 - dist(f, DIP) / d.d0), 0, 1.1); max = lerp(110, 6, clamp((kid.u - 0.9) / 0.7, 0, 1)); if (hit) max = Math.min(max, 40);    // すくう前は、かなり自由に動く（振っても、何も起きない）
+    if (kid.u > 1.93){ d.B = 1; d.L = lipD(f, p); }
+  } else { to = Math.max(3, uOf(1 - lipD(f, p) / d.L)); max = lerp(6, 34, clamp((kid.u - 3.2) / 0.8, 0, 1)); }   // 入れたら、止まらずにすくう
+  kid.u += clamp((to - kid.u) * (1 - Math.exp(-dt * 16)), -dt * 5, dt * 5);
+  if (d.B && kid.u > 2.35){ const l = clamp((kid.u - 2.35) / 0.5, 0, 1); if (l > kid.load){ if (kid.load < 0.9 && l >= 0.9){ G.scoop++; softTap(); } kid.load = l; } }
+  mouthBy(kid);
+  const h = poseAt(kid.u).h, o = soft(f.x - h.x, f.y - h.y, max), q = 1 - Math.exp(-dt * 20);
+  kid.so = { x: lerp(kid.so.x, o.x, q), y: lerp(kid.so.y, o.y, q) };
+  setP(kid, poseAt(kid.u));
+  if (kid.load > 0.9 && kid.u > 5.75){ drag = null; G.busy = true; eat(kid, got); }
+}
+// スプーンのほか：使う場所に近づいた分だけ、手が進む。くしは、髪に当ててから、下へ動かした分だけとかす
+const headTop = p => (I === ITEM.comb || I === ITEM.hat) && Math.hypot(p.x - HEAD.x, p.y - HEAD.y) < 135 && p.y < HEAD.y - 30;
+const useD = (f, p) => headTop(p) ? 0 : Math.min(dist(f, I.key[I.end].h), Math.max(0, Math.hypot(p.x - I.use[0], p.y - I.use[1]) - I.use[2]));
+function updUse(dt){
+  const d = drag, p = d.p, f = { x: p.x + d.ox, y: p.y + d.oy }, E = I.end; let to, max;
+  if (!d.B){
+    to = E * clamp((1 - useD(f, p) / d.d0) / 0.86, 0, 1); max = lerp(90, 5, clamp(kid.u / E * 1.15, 0, 1));
+    if (I === ITEM.comb && kid.u > E - 0.08){ d.B = 1; d.y0 = p.y; softTap(); }
+  } else { if (kid.u < 3.3) d.y0 = Math.min(d.y0, p.y); to = 3 + 2 * clamp((p.y - d.y0) / 70, 0, 1); max = 8; }
+  kid.u += clamp((to - kid.u) * (1 - Math.exp(-dt * 14)), -dt * 6, dt * (d.B ? 3.6 : 6)); combBy(kid);
+  const h = poseAt(kid.u).h, o = soft(f.x - h.x, f.y - h.y, max), q = 1 - Math.exp(-dt * 20);
+  kid.so = { x: lerp(kid.so.x, o.x, q), y: lerp(kid.so.y, o.y, q) };
+  setP(kid, poseAt(kid.u));
+  if (kid.u > (I === ITEM.comb ? 4.88 : E - 0.1) && (I !== ITEM.comb || d.B)){ drag = null; G.busy = true; finish(kid, got); }
 }
 // 触れたとき：スプーン（か、持っている手）の近くだけ
 function segD(p, a, b){ const vx = b.x - a.x, vy = b.y - a.y, u = clamp(((p.x - a.x) * vx + (p.y - a.y) * vy) / (vx * vx + vy * vy), 0, 1); return Math.hypot(p.x - a.x - vx * u, p.y - a.y - vy * u); }
 function down(q, id){
-  const p = toP(kid, q), e = { x: kid.tip.x + Math.cos(kid.ang) * 160, y: kid.tip.y + Math.sin(kid.ang) * 160 };
-  if (segD(p, kid.tip, e) > 74) return;
-  const g = gripOf(kid);
-  drag = { id, p, ox: g.x - p.x, oy: g.y - p.y };
-  kid.tid++;
-  if (!kid.hold && !kid.grabbing) grab(kid, 0.22, () => { if (!drag) let_(); });
+  const p = toP(kid, q), H = I.hit, a = rot([H[0], H[1]], kid.ang), b = rot([H[2], H[3]], kid.ang), t = kid.tip;
+  if (segD(p, { x: t.x + a.x, y: t.y + a.y }, { x: t.x + b.x, y: t.y + b.y }) > Math.max(H[4], 54 / (V.s * kid.k))) return;   // 小さい画面でも、指1本分より広く
+  const g = gripOf(kid), B = spoon() && kid.load > 0.9; tws = tws.filter(w => !w.wait);
+  drag = { id, p, ox: g.x - p.x, oy: g.y - p.y, B, d0: Math.max(60, spoon() ? dist(g, DIP) : useD(g, p)) };
+  if (B) drag.L = lipD(g, p) / (1 - Math.min(0.8, gOf(kid.u)));
+  if (!kid.hold && !kid.grabbing) grab(kid, 0.18, () => { if (!drag) let_(); });
 }
 function move(q){ drag.p = toP(kid, q); }
 // はなしたとき：すくう前は机へ戻る。すくったあとは、持ったまま待つ
 function let_(){
   if (!kid.hold || G.ph !== 'play') return;
-  if (kid.load) return tipTo(kid, WAIT, 0.6);
-  G.busy = true; putBack(kid, 0.7, () => { G.busy = false; });
+  if (spoon() && kid.u > 1.9){ const u0 = kid.u, s0 = kid.so; tween(u0 < 3 ? 0.9 : 0.6, e => { kid.u = lerp(u0, 4, e); kid.load = Math.max(kid.load, clamp((kid.u - 2.35) / 0.5, 0, 1)); kid.so = { x: s0.x * (1 - e), y: s0.y * (1 - e) }; mouthBy(kid); setP(kid, poseAt(kid.u)); }); tws[tws.length - 1].wait = 1; return; }
+  kid.load = 0;
+  G.busy = true; putBack(kid, 0.5, () => { G.busy = false; });
 }
 const up = let_;
 
@@ -559,7 +646,7 @@ function got(){
 function endRound(){
   if (G.ph !== 'found' && G.ph !== 'done') return;
   G.ph = 'end'; $('nextBtn').classList.remove('show');
-  tween(0.5, e => { kid.happy = 1 - e; kid.sp = 1 - e; }, () => later(0.3, newRound));
+  const t0 = kid.tidy; tween(0.5, e => { kid.happy = 1 - e; kid.sp = 1 - e; kid.tidy = t0 * (1 - e); }, () => later(0.3, newRound));
 }
 
 // ---- 見本：大人が横に出て、別のスプーンで、すくって食べて見せる ----
@@ -568,16 +655,13 @@ function demo(){
   stopSpeech(); setup(); G.ph = 'demo'; G.demo = true; kid.sp = 1;
   const a = place(), b = placeK(), c = placeA(), out = V.right + 330;
   const slide = (p, q) => e => { kid.x = lerp(p.x, q.x, e); kid.k = lerp(p.k, q.k, e); };
-  tween(0.8, slide(a, b)); if (port()) tween(0.5, e => { kid.sp = 1 - e; }); big.a = 1; big.x = out;
+  tween(0.8, slide(a, b)); if (port() || phone()) tween(0.5, e => { kid.sp = 1 - e; }); big.a = 1; big.x = out;
   tween(0.9, e => { big.x = lerp(out, c.x, e); }, () => {
     say(phrase());
-    later(0.7, () => grab(big, 0.5, () => tipTo(big, { x: 76, y: -10 }, 0.6, () => tipTo(big, { x: 56, y: 72 }, 0.6, () => {
-      big.load = 1; softTap();
-      later(0.2, () => tipTo(big, WAIT, 0.7, () => later(0.2, () => tipTo(big, { x: MOUTH.x + 60, y: MOUTH.y + 14 }, 1, () => eat(big, () => {
-        tween(0.4, e => { big.happy = e; });
-        later(2.6, () => { tween(0.8, e => { big.x = lerp(c.x, out, e); }, () => { big.a = 0; }); later(0.2, () => tween(0.8, slide(b, a), () => { kid.sp = 1; G.demo = false; G.ph = 'play'; G.busy = false; })); });
-      })))));
-    }))));
+    const end = () => { tween(0.4, e => { big.happy = e; }); later(2.6, () => { tween(0.8, e => { big.x = lerp(c.x, out, e); }, () => { big.a = 0; }); later(0.2, () => tween(0.8, slide(b, a), () => { kid.sp = 1; G.demo = false; G.ph = 'play'; G.busy = false; })); }); };
+    const scoop = () => goU(big, 2, 1.1, () => later(0.15, () => goU(big, 3, 0.8, () => { softTap(); goU(big, 4, 0.6, () => later(0.2, () => goU(big, 6, 1.2, () => finish(big, end)))); })));
+    const carry = () => goU(big, I.end, 2, () => later(0.15, () => I === ITEM.comb ? goU(big, 5, 1.3, () => finish(big, end)) : finish(big, end)));
+    later(0.7, () => grab(big, 0.5, spoon() ? scoop : carry));
   });
 }
 
@@ -589,7 +673,7 @@ function limb(pts, w, c){
   ctx.strokeStyle = shade(c, -0.2); ctx.lineWidth = w + 2.5 * LOOK[S.look].lw; ctx.stroke(); ctx.strokeStyle = c; ctx.lineWidth = w; ctx.stroke();
 }
 function table(){
-  const y = kid.y, f = V.h - (port() ? 70 : 42), l = V.left - 4, w = V.right - V.left + 8;
+  const y = kid.y, f = V.h - (port() ? (phone() ? 40 : 70) : phone() ? 4 : hatty() ? 24 : 42), l = V.left - 4, w = V.right - V.left + 8;
   ctx.fillStyle = '#e6c496'; ctx.fillRect(l, y, w, f - y);
   ctx.beginPath(); ctx.moveTo(l, y); ctx.lineTo(l + w, y); strokeEdge();
   ctx.strokeStyle = 'rgba(150,110,70,.16)'; ctx.lineWidth = 2.5;
@@ -602,11 +686,14 @@ const inP = (m, fn) => { if (m.a < 0.01) return; ctx.save(); ctx.translate(m.x, 
 // 体と顔（机のむこう側）
 function drawBody(m, C, skin){
   const h = HEAD, r = h.r;
-  if (m.adult){ dotC(-84, h.y - 62, 40, C.hair); ctx.beginPath(); ctx.arc(-84, h.y - 62, 40, 0, TAU); strokeEdge(); }     // 結んだ髪
   limb([{ x: -4, y: -190 }, { x: -4, y: -130 }], 52, skin);
   ctx.beginPath(); ctx.moveTo(-34, -162); ctx.quadraticCurveTo(-92, -156, -96, -96); ctx.lineTo(-100, 30); ctx.lineTo(96, 30); ctx.lineTo(92, -100); ctx.quadraticCurveTo(86, -154, 32, -162); ctx.quadraticCurveTo(0, -136, -34, -162); ctx.closePath();
   ctx.fillStyle = C.shirt; ctx.fill(); strokeEdge();
-  // 頭：右を向いた斜めの顔
+  // 頭：右を向いた斜めの顔。首を中心に、スプーンの方へ寄せる
+  ctx.save(); ctx.translate(m.P.hd[0], m.P.hd[1] - 170); ctx.rotate(m.P.hd[2]); ctx.translate(0, 170);
+  if (I === ITEM.comb) longHair(m, C);
+  else if (m.adult && !hatty()){ dotC(-84, h.y - 62, 40, C.hair); ctx.beginPath(); ctx.arc(-84, h.y - 62, 40, 0, TAU); strokeEdge(); }     // 結んだ髪
+  else if (m.adult){ dotC(-92, h.y + 34, 34, C.hair); ctx.beginPath(); ctx.arc(-92, h.y + 34, 34, 0, TAU); strokeEdge(); }
   ctx.beginPath(); ctx.ellipse(h.x, h.y, r, r * 0.97, 0, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge();
   // 髪：後ろ（左）から前髪まで
   ctx.beginPath(); ctx.moveTo(-52, h.y + 78); ctx.quadraticCurveTo(-112, h.y + 46, -103, h.y - 14); ctx.quadraticCurveTo(-92, h.y - 104, 6, h.y - 104); ctx.quadraticCurveTo(82, h.y - 102, 97, h.y - 24);
@@ -614,8 +701,9 @@ function drawBody(m, C, skin){
   ctx.fillStyle = C.hair; ctx.fill(); strokeEdge(0.7);
   ctx.beginPath(); ctx.ellipse(-44, h.y + 14, 14, 19, 0.1, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge();
   ctx.beginPath(); ctx.arc(-43, h.y + 15, 7, -2.2, 1.2); ctx.strokeStyle = shade(skin, -0.2); ctx.lineWidth = 2.5; ctx.stroke();
-  // 目：スプーンの先を見る
-  const L = m.look ? toP(m, m.look) : m.tip, an = Math.atan2(L.y - h.y, L.x - 40), ex = Math.cos(an) * 5, ey = Math.sin(an) * 5;
+  if (I === ITEM.comb) frontHair(m, C);
+  // 目：持っている物を見る
+  const L = m.look ? toP(m, m.look) : m.worn ? { x: 220, y: -250 } : m.tip, an = Math.atan2(L.y - h.y, L.x - 40), ex = Math.cos(an) * 5, ey = Math.sin(an) * 5;
   [[10, 9.5], [66, 8.5]].forEach(([x, s]) => {
     if (m.happy > 0.5){ ctx.beginPath(); ctx.arc(x, h.y + 4, s, PI * 1.12, PI * 1.88); ctx.strokeStyle = '#3a3326'; ctx.lineWidth = 4.5; ctx.lineCap = 'round'; ctx.stroke(); }
     else { ctx.beginPath(); ctx.ellipse(x + ex, h.y - 2 + ey, s * 0.86, s, 0, 0, TAU); ctx.fillStyle = '#3a3326'; ctx.fill(); dotC(x + ex + 2.5, h.y - 5 + ey, 2.4, '#fff'); }
@@ -627,8 +715,29 @@ function drawBody(m, C, skin){
   const M = MOUTH;
   if (m.open > 0.05){ ctx.beginPath(); ctx.ellipse(M.x, M.y, 17, 3 + 15 * m.open, 0, 0, TAU); ctx.fillStyle = '#9c4f45'; ctx.fill(); ctx.strokeStyle = '#8a5a48'; ctx.lineWidth = 2.5; ctx.stroke(); }
   else { const s = 13 + m.happy * 7 - ch * 1.4; ctx.beginPath(); ctx.arc(M.x, M.y - 7 + ch * 0.7, s, 0.3, PI - 0.3); ctx.strokeStyle = '#8a5a48'; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.stroke(); }
+  if (m.worn){ ctx.globalAlpha = m.sp; ctx.save(); ctx.translate(m.tip.x, m.tip.y); DRAW[S.item](m); ctx.restore(); }          // 身につけた物は、顔と一緒に動く
+  ctx.restore();
 }
 const FOOD = '#f3c65c';
+// くしの時だけの、長めの髪。m.tidy が 0 → 1 で、はねた髪がととのう
+function longHair(m, C){
+  const y = HEAD.y, w = 1 - m.tidy, z = i => w * [9, -7, 11, -8, 10, -6, 8][i % 7];
+  ctx.beginPath(); ctx.moveTo(10, y - 104);
+  ctx.quadraticCurveTo(92 + z(0), y - 106 + z(1), 112 + z(2), y - 40); ctx.quadraticCurveTo(132 + z(3) * 1.6, y - 4, 118 + z(4) * 1.5, y + 28); ctx.quadraticCurveTo(136 + z(5) * 2, y + 56, 122 + z(0) * 2, y + 96); ctx.quadraticCurveTo(102, y + 104 + z(1), 84 + z(3), y + 92 + z(2));
+  ctx.lineTo(-60, y + 92); ctx.quadraticCurveTo(-92 + z(4), y + 108 + z(5), -118 - z(2), y + 92); ctx.quadraticCurveTo(-128, y + 20, -106, y - 20); ctx.quadraticCurveTo(-90, y - 106, 10, y - 104); ctx.closePath();
+  ctx.fillStyle = shade(C.hair, -0.06); ctx.fill(); strokeEdge(0.7);
+}
+function frontHair(m, C){
+  const y = HEAD.y, w = 1 - m.tidy; ctx.lineCap = 'round';
+  // 右がわの髪の束
+  ctx.beginPath(); ctx.moveTo(60, y - 88); ctx.quadraticCurveTo(108 + w * 12, y - 62, 112 - w * 6, y - 6); ctx.quadraticCurveTo(126 + w * 18, y + 40, 114 + w * 10, y + 92); ctx.quadraticCurveTo(98, y + 100 - w * 10, 90 - w * 8, y + 84); ctx.quadraticCurveTo(100 + w * 8, y + 34, 92, y - 8); ctx.quadraticCurveTo(84, y - 44, 56, y - 56); ctx.closePath();
+  ctx.fillStyle = C.hair; ctx.fill(); strokeEdge(0.7);
+  // はねた毛
+  if (w > 0.02){ ctx.globalAlpha *= Math.min(1, w * 1.5); ctx.strokeStyle = C.hair; ctx.lineWidth = 6;
+    [[20, -100, 34, -128, 52, -126], [58, -92, 84, -112, 98, -100], [92, -62, 122, -72, 134, -56], [112, -10, 140, -14, 148, 4], [116, 44, 146, 44, 150, 64], [-30, -98, -40, -124, -60, -122]].forEach(q => { ctx.beginPath(); ctx.moveTo(q[0], y + q[1]); ctx.quadraticCurveTo(lerp(q[0], q[2], w), y + lerp(q[1], q[3], w), lerp(q[0], q[4], w), y + lerp(q[1], q[5], w)); ctx.stroke(); }); ctx.globalAlpha = 1; }
+  // ととのうと、つやが出る
+  if (m.tidy > 0.3){ ctx.beginPath(); ctx.moveTo(74, y - 70); ctx.quadraticCurveTo(104, y - 40, 104, y + 4); ctx.strokeStyle = `rgba(255,255,255,${0.3 * m.tidy})`; ctx.lineWidth = 7; ctx.stroke(); }
+}
 function bowlBack(){
   const b = BOWL; shadow(b.x, b.y + 82, 62);
   ctx.beginPath(); ctx.ellipse(b.x, b.y, b.rx, b.ry, 0, 0, TAU); ctx.fillStyle = '#fbf7ee'; ctx.fill(); strokeEdge();
@@ -645,38 +754,79 @@ function bowlFront(){
 function drawSpoon(m){
   if (m.sp < 0.01) return;
   const t = m.tip; ctx.save(); ctx.globalAlpha = m.sp;
-  if (!m.hold) shadow(t.x + 62, t.y + 13, 96);
-  ctx.save(); ctx.translate(t.x, t.y); ctx.rotate(m.ang);
-  ctx.beginPath(); ctx.moveTo(20, -5); ctx.lineTo(150, -8); ctx.quadraticCurveTo(164, 0, 150, 8); ctx.lineTo(20, 5); ctx.closePath(); ctx.fillStyle = '#dc6d5c'; ctx.fill(); strokeEdge();
+  if (!m.hold){ ctx.save(); ctx.translate(t.x + 4, t.y + 12); ctx.rotate(m.ang); ctx.beginPath(); ctx.ellipse(54, 0, 86, 13, 0, 0, TAU); ctx.fillStyle = 'rgba(90,64,40,.13)'; ctx.fill(); ctx.restore(); }
+  const bx = phone() ? 1.12 : 1, by = phone() ? 1.32 : 1;                                   // iPhone では、太く大きく
+  ctx.save(); ctx.translate(t.x, t.y); ctx.rotate(m.ang); ctx.scale(bx, by);
+  ctx.beginPath(); ctx.moveTo(22, -5); ctx.lineTo(62, -9); ctx.lineTo(128, -11); ctx.quadraticCurveTo(146, 0, 128, 11); ctx.lineTo(62, 9); ctx.lineTo(22, 5); ctx.closePath(); ctx.fillStyle = '#dc6d5c'; ctx.fill(); strokeEdge();
   ctx.beginPath(); ctx.ellipse(0, 0, 31, 19, 0, 0, TAU); ctx.fillStyle = '#e6806f'; ctx.fill(); strokeEdge();
   ctx.beginPath(); ctx.ellipse(-1, 1, 23, 12, 0, 0, TAU); ctx.fillStyle = '#c45a4b'; ctx.fill();
   ctx.restore();
-  if (m.load){ ctx.beginPath(); ctx.ellipse(t.x, t.y - 7, 22, 14, m.ang * 0.4, 0, TAU); ctx.fillStyle = FOOD; ctx.fill(); strokeEdge(); ctx.beginPath(); ctx.ellipse(t.x - 6, t.y - 12, 8, 3.5, -0.2, 0, TAU); ctx.fillStyle = 'rgba(255,240,190,.8)'; ctx.fill(); }
+  if (m.load > 0.05){ ctx.beginPath(); ctx.ellipse(t.x, t.y - 7 * m.load, 22 * m.load * bx, 14 * m.load * by, m.ang * 0.4, 0, TAU); ctx.fillStyle = FOOD; ctx.fill(); strokeEdge(); if (m.load > 0.9) ctx.beginPath(), ctx.ellipse(t.x - 6, t.y - 12, 8, 3.5, -0.2, 0, TAU); ctx.fillStyle = m.load > 0.9 ? 'rgba(255,240,190,.8)' : FOOD; ctx.fill(); }
   ctx.restore();
 }
-function drawArm(m, C, skin){
-  const h = handOf(m), s = SHO, dx = h.x - s.x, dy = h.y - s.y, L = Math.min(Math.hypot(dx, dy), SEG * 2) || 1;
-  const sg = clamp(L * 0.56 + 8, 112, SEG), b = Math.sqrt(Math.max(0, sg * sg - L * L / 4)) / L;
-  const c = [1, -1].map(d => ({ x: s.x + dx / 2 - dy * b * d, y: s.y + dy / 2 + dx * b * d }));
-  const e = c[0].x * 0.6 + c[0].y > c[1].x * 0.6 + c[1].y ? c[0] : c[1];                      // ひじは、体の外がわ・下へ
-  limb([s, e, h], 34, skin); limb([s, { x: lerp(s.x, e.x, 0.72), y: lerp(s.y, e.y, 0.72) }], 50, C.shirt);
+// ---- コップ・くし・ぼうし・めがね（物の中心が 0,0）----
+const DRAW = {
+  cup(m){
+    ctx.beginPath(); ctx.arc(42, 0, 22, -1.35, 1.35); ctx.strokeStyle = shade('#edb45c', -0.2); ctx.lineWidth = 15; ctx.lineCap = 'round'; ctx.stroke(); ctx.strokeStyle = '#edb45c'; ctx.lineWidth = 11.5; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-42, -48); ctx.lineTo(-34, 42); ctx.quadraticCurveTo(-32, 50, -22, 50); ctx.lineTo(22, 50); ctx.quadraticCurveTo(32, 50, 34, 42); ctx.lineTo(42, -48); ctx.closePath(); ctx.fillStyle = '#f0bd6a'; ctx.fill(); strokeEdge();
+    dotC(-12, 6, 6, 'rgba(255,255,255,.65)'); dotC(8, -8, 6, 'rgba(255,255,255,.65)'); dotC(6, 24, 6, 'rgba(255,255,255,.65)');
+    ctx.beginPath(); ctx.ellipse(0, -48, 42, 11, 0, 0, TAU); ctx.fillStyle = '#d99d48'; ctx.fill();
+    ctx.save(); ctx.clip(); ctx.beginPath(); ctx.ellipse(0, -45 + (1 - m.full) * 14, 37, 9, 0, 0, TAU); ctx.fillStyle = '#fffaf0'; ctx.fill(); ctx.restore();
+    ctx.beginPath(); ctx.ellipse(0, -48, 42, 11, 0, 0, TAU); strokeEdge();
+  },
+  comb(){
+    ctx.fillStyle = '#6fa8a0'; for (let i = 0; i < 9; i++){ rrect(-46 + i * 10.2, 4, 6, 27, 3); ctx.fill(); strokeEdge(0.6); }
+    ctx.beginPath(); ctx.moveTo(-50, -10); ctx.quadraticCurveTo(0, -20, 46, -11); ctx.lineTo(120, -11); ctx.quadraticCurveTo(136, 0, 120, 11); ctx.lineTo(46, 11); ctx.lineTo(-44, 11); ctx.quadraticCurveTo(-56, 8, -50, -10); ctx.closePath(); ctx.fillStyle = '#82bab1'; ctx.fill(); strokeEdge();
+  },
+  hat(){
+    ctx.beginPath(); ctx.ellipse(0, 0, 122, 25, 0, 0, TAU); ctx.fillStyle = '#e9c25e'; ctx.fill(); strokeEdge();
+    ctx.beginPath(); ctx.moveTo(-88, -2); ctx.bezierCurveTo(-88, -66, -58, -90, 0, -90); ctx.bezierCurveTo(58, -90, 88, -66, 88, -2); ctx.quadraticCurveTo(0, 20, -88, -2); ctx.closePath(); ctx.fillStyle = '#f2cf72'; ctx.fill(); strokeEdge();
+    ctx.beginPath(); ctx.moveTo(-88, -4); ctx.quadraticCurveTo(0, 18, 88, -4); ctx.lineTo(86, -24); ctx.quadraticCurveTo(0, -4, -86, -24); ctx.closePath(); ctx.fillStyle = '#d9786a'; ctx.fill(); strokeEdge(0.7);
+  },
+  glasses(m){
+    const c = '#5d7fa6'; ctx.lineCap = 'round'; ctx.strokeStyle = c; ctx.lineWidth = 7;
+    ctx.beginPath(); ctx.moveTo(-55, -4); ctx.lineTo(-84, 6); ctx.stroke();
+    if (!m.worn){ ctx.beginPath(); ctx.moveTo(53, -4); ctx.lineTo(80, 5); ctx.stroke(); }
+    ctx.beginPath(); ctx.moveTo(-6, -6); ctx.quadraticCurveTo(1, -12, 7, -6); ctx.stroke();
+    [[-29, 27], [29, 24]].forEach(([x, r]) => { ctx.beginPath(); ctx.arc(x, 0, r, 0, TAU); ctx.fillStyle = 'rgba(214,234,246,.34)'; ctx.fill(); ctx.stroke(); ctx.save(); ctx.lineWidth = 3.5; ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.beginPath(); ctx.arc(x, 0, r - 9, 3.6, 4.5); ctx.stroke(); ctx.restore(); });
+  }
+};
+const SHW = { cup: [0, 52, 42], comb: [30, 24, 74], hat: [0, 20, 118], glasses: [0, 30, 66] };
+function drawObj(m){
+  if (m.sp < 0.01 || m.worn) return;
+  ctx.save(); ctx.globalAlpha = m.sp; ctx.translate(m.tip.x, m.tip.y);
+  if (!m.hold){ const q = SHW[S.item]; if (S.item !== 'comb') shadow(q[0], q[1], q[2]); }
+  ctx.rotate(m.ang); DRAW[S.item](m); ctx.restore();
 }
+function armPath(S0, E, H, t){
+  const a = { x: lerp(S0.x, E.x, 0.62), y: lerp(S0.y, E.y, 0.62) }, b = { x: lerp(E.x, H.x, 0.42), y: lerp(E.y, H.y, 0.42) };
+  ctx.beginPath(); ctx.moveTo(S0.x, S0.y); ctx.lineTo(a.x, a.y); if (t) return; ctx.quadraticCurveTo(E.x, E.y, b.x, b.y); ctx.lineTo(H.x, H.y);
+}
+function softArm(S0, E, H, C, skin){
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round'; const lw = 2.5 * LOOK[S.look].lw;
+  armPath(S0, E, H); ctx.strokeStyle = shade(skin, -0.2); ctx.lineWidth = 42 + lw; ctx.stroke(); ctx.strokeStyle = skin; ctx.lineWidth = 42; ctx.stroke();
+  armPath(S0, E, H, 1); ctx.strokeStyle = shade(C.shirt, -0.2); ctx.lineWidth = 58 + lw; ctx.stroke(); ctx.strokeStyle = C.shirt; ctx.lineWidth = 58; ctx.stroke();
+}
+const drawArm = (m, C, skin) => softArm(SHO, m.P.e, m.P.h, C, skin);
 function drawFist(m, skin){
-  const h = handOf(m), an = m.hold ? m.ang : 0.2;
-  ctx.save(); ctx.translate(h.x, h.y); ctx.rotate(an);
-  rrect(-25, -22, 50, 46, 20); ctx.fillStyle = skin; ctx.fill(); strokeEdge();
-  ctx.strokeStyle = shade(skin, -0.2); ctx.lineWidth = 2.4; ctx.lineCap = 'round'; [-10, 1, 12].forEach(x => { ctx.beginPath(); ctx.moveTo(x, 6); ctx.lineTo(x, 19); ctx.stroke(); });
-  ctx.beginPath(); ctx.ellipse(-12, -14, 16, 9, 0.15, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge(0.8);
+  const h = m.P.h; ctx.save(); ctx.translate(h.x, h.y); ctx.rotate(m.hold ? m.ang : 0.15);
+  ctx.beginPath(); ctx.ellipse(-20, 12, 19, 11, 0.25, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge(0.8);                       // 親指
+  rrect(-27, -27, 56, 52, 23); ctx.fillStyle = skin; ctx.fill(); strokeEdge();
+  ctx.strokeStyle = shade(skin, -0.2); ctx.lineWidth = 2.4; ctx.lineCap = 'round'; [-12, 1, 14].forEach(x => { ctx.beginPath(); ctx.moveTo(x, -4); ctx.quadraticCurveTo(x - 2, 8, x, 17); ctx.stroke(); });
   ctx.restore();
+}
+function drawFlat(x, y, skin){                                       // 机に置いた、反対の手
+  [[20, -9, -0.25], [26, 1, -0.05], [24, 11, 0.15], [15, 19, 0.4]].forEach(([a, b, r]) => { ctx.save(); ctx.translate(x + a, y + b); ctx.rotate(r); rrect(-16, -7, 32, 14, 7); ctx.fillStyle = skin; ctx.fill(); strokeEdge(0.8); ctx.restore(); });
+  ctx.beginPath(); ctx.ellipse(x, y + 4, 25, 21, 0.2, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge(0.8);
+  ctx.beginPath(); ctx.ellipse(x - 6, y - 6, 24, 18, 0.5, 0, TAU); ctx.fillStyle = skin; ctx.fill();
 }
 // 机の手前がわ：茶わん・スプーン・腕
 function drawFront(m, C, skin){
-  const w = { x: BOWL.x - BOWL.rx + 2, y: BOWL.y + 26 };
-  limb([{ x: -76, y: -112 }, { x: -112, y: -8 }, { x: w.x - 6, y: w.y - 4 }], 32, skin); limb([{ x: -76, y: -112 }, { x: -101, y: -40 }], 46, C.shirt);
-  bowlBack(); const dip = m.hold && !m.put && Math.abs(m.tip.x - BOWL.x) < 84 && m.tip.y > BOWL.y - 28 && m.tip.y < BOWL.y + 44;
+  softArm({ x: -78, y: -106 }, { x: -116, y: 0 }, { x: -62, y: 62 }, C, skin); drawFlat(-48, 68, skin);
+  if (!spoon()){ if (!m.hold) drawObj(m); drawArm(m, C, skin); if (m.hold) drawObj(m); drawFist(m, skin); return; }
+  bowlBack(); const dip = m.hold && m.u > 1.25 && m.u < 3.45 && (m !== kid || G.ph !== 'found') && Math.abs(m.tip.x - BOWL.x) < 84 && m.tip.y > BOWL.y - 34;
   if (dip) drawSpoon(m);
   bowlFront();
-  ctx.beginPath(); ctx.ellipse(w.x, w.y, 17, 21, -0.3, 0, TAU); ctx.fillStyle = skin; ctx.fill(); strokeEdge();   // 茶わんをささえる手
   if (!m.hold) drawSpoon(m);
   drawArm(m, C, skin);
   if (m.hold && !dip) drawSpoon(m);                  // 運ぶ間、スプーンが腕でかくれないように
@@ -780,11 +930,12 @@ $('introBtn').addEventListener('click', () => { ensureAC(); unlockSpeech(); intr
 
 // ---- 支援者メニュー（右上の点を1.2秒長押し）----
 const gear = $('gear');
-let holdTimer = null, pendingNew = false;
-function openPanel(){ stopSpeech(); undoStack.length = 0; setMore(false); markOpts(); pendingNew = false; $('panel').classList.add('open'); $('closeBtn').focus({ preventScroll: true }); $('panel').querySelector('.sheet').scrollTop = 0; }
+let holdTimer = null, pendingNew = false, itemBefore = 'spoon';
+function openPanel(){ stopSpeech(); undoStack.length = 0; setMore(false); markOpts(); pendingNew = false; itemBefore = S.item; $('panel').classList.add('open'); $('closeBtn').focus({ preventScroll: true }); $('panel').querySelector('.sheet').scrollTop = 0; }
 function closePanel(){
   $('panel').classList.remove('open'); gear.focus();
-  if (started && pendingNew) newRound();
+  if (started && (pendingNew || S.item !== itemBefore)) newRound();
+  itemBefore = S.item;
   pendingNew = false;
 }
 gear.addEventListener('pointerdown', e => {
@@ -794,7 +945,7 @@ gear.addEventListener('pointerdown', e => {
 ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => gear.addEventListener(ev, () => { clearTimeout(holdTimer); gear.classList.remove('hold'); }));
 gear.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openPanel(); } });
 
-function curOpts(){ return { voice: S.voice, mspd: S.mspd, next: S.next, touch: S.touch, look: S.look, cel: S.cel, vol: S.sound ? String(S.vol) : '0', skin: S.skin }; }
+function curOpts(){ return { item: S.item, voice: S.voice, mspd: S.mspd, next: S.next, touch: S.touch, look: S.look, cel: S.cel, vol: S.sound ? String(S.vol) : '0', skin: S.skin }; }
 const MORE_DEF = { touch: 'first', look: 'mid', cel: 'soft', vol: '30', skin: 'a' };
 const MORE_LBL = { touch: { all: '触れ方：どの指でも' }, look: { soft: '見た目：やさしい', strong: '見た目：はっきり' }, cel: { none: 'お祝い：なし', mid: 'お祝い：ふつう', big: 'お祝い：派手' }, vol: { '0': '音：なし', '15': '音：小', '45': '音：大' }, skin: { b: '肌の色2', c: '肌の色3' } };
 function markOpts(){
@@ -830,7 +981,7 @@ $('panel').addEventListener('click', e => {
   else if (b.id === 'voiceTestBtn'){ ensureAC(); say(phrase(), true); }
   else if (b.id === 'moreBtn') setMore(!$('more').classList.contains('open'));
   else if (b.id === 'closeBtn'){ unlockSpeech(); closePanel(); }
-  else if (b.id === 'introAgainBtn'){ $('panel').classList.remove('open'); intro.classList.remove('hide'); }
+  else if (b.id === 'introAgainBtn'){ closePanel(); intro.classList.remove('hide'); }
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('panel').classList.contains('open')) closePanel(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden){ stopSpeech(); if (AC) AC.suspend(); } else if (AC && intro.classList.contains('hide')) AC.resume(); });
@@ -839,10 +990,9 @@ let rzT = null;
 window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { resize(); if (started) newRound(); }, 200); });
 
 // 自動確認用（画面には出ない）
-const aim = t => { let g = { x: t.x + GRIP, y: t.y }; for (let i = 0; i < 60; i++){ const a = angG(g.y), n = { x: t.x + Math.cos(a) * GRIP, y: t.y + Math.sin(a) * GRIP }; g = { x: (g.x + n.x) / 2, y: (g.y + n.y) / 2 }; } return g; };   // 先を t に置くための、持つ所
 window.__ta = {
-  st: () => ({ ph: G.ph, busy: G.busy, demo: G.demo, found: G.found, scoop: G.scoop, frozen, drag: !!drag, hold: kid.hold, load: kid.load, sp: kid.sp, big: big.a,
-               tip: toS(ofP(kid, kid.tip)), handle: toS(ofP(kid, gripOf(kid))), bowl: toS(ofP(kid, BOWL)), aimBowl: toS(ofP(kid, aim({ x: BOWL.x, y: 62 }))), aimMouth: toS(ofP(kid, aim({ x: MOUTH.x + 8, y: MOUTH.y + 6 }))), aimEmpty: toS(ofP(kid, aim({ x: MOUTH.x + 8, y: MOUTH.y + 6 }))), mouth: toS(ofP(kid, MOUTH)), head: toS(ofP(kid, HEAD)), next: $('nextBtn').classList.contains('show') }),
+  st: () => { const L = q => toS(ofP(kid, q)); return { ph: G.ph, busy: G.busy, demo: G.demo, found: G.found, scoop: G.scoop, item: S.item, frozen, drag: !!drag, hold: kid.hold, load: kid.load, worn: kid.worn, tidy: kid.tidy, full: kid.full, sp: kid.sp, big: big.a, u: kid.u, k: kid.k * V.s,
+    tip: L(kid.tip), handle: L(gripOf(kid)), bowl: L(BOWL), aimBowl: L({ x: BOWL.x, y: 50 }), mouth: L(MOUTH), aimMouth: L(MOUTH), head: L(HEAD), use: I.use ? L({ x: I.use[0], y: I.use[1] }) : L(MOUTH), next: $('nextBtn').classList.contains('show') }; },
   set: (k, v) => { applySet(k, v); markOpts(); }, round: () => newRound(), demo: () => demo(), phrase: () => phrase(), speed: k => { timeScale = k; }
 };
 
