@@ -1,0 +1,11 @@
+{
+  "id": "tsukau-asobi",
+  "title": "つかう あそび",
+  "desc": "スプーンですくって、口へ運ぶ。",
+  "url": "https://tsukau-asobi.vbw.workers.dev/",
+  "order": [14],
+  "icon": "tsukau",
+  "thumb": "",
+  "group": "main",
+  "hidden": false
+}
